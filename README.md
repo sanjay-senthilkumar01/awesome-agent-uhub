@@ -776,6 +776,7 @@ A curated list of awesome AI Agent frameworks, libraries and software.
 * [erickochen/purple](https://github.com/erickochen/purple) - Free, open-source terminal SSH manager and SSH config editor in Rust for macOS and Linux that keeps ~/.ssh/config in sync with 18 cloud providers, monitors live SSH tunnels and manages Docker and Podman containers fleet-wide. Plus scp, Vault SSH certs and an MCP server for AI agents.
 * [RekklesNA/ProxmoxMCP-Plus](https://github.com/RekklesNA/ProxmoxMCP-Plus) - Use MCP and OpenAPI to safely control Proxmox VE VMs, LXCs, backups, and snapshots from LLMs and AI agents.
 * [superserve-ai/superserve](https://github.com/superserve-ai/superserve) - Sandbox infrastructure for AI Agents
+* [sandscale/sandscale-js](https://github.com/sandscale/sandscale-js) - TypeScript SDK for Sandscale: start Firecracker microVM sandboxes and cloud workspaces for AI agents, run commands, move files and receive webhooks.
 
 ### Monitoring and Observability
 
